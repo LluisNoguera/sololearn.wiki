@@ -1,18 +1,19 @@
-![Certificat](C:\Users\Alumne\Documents\Captures Sololearn)
-![Perfil](https://drive.google.com/file/d/11fnQWH6E8TaYvYJdrPex2I4VxR3Hf9A2/view?usp=sharing)
-![Clases1](https://drive.google.com/file/d/1hj0bt8yYfGbCw8cOxt9Qt0y6eX8vf6jO/view?usp=sharing)
-![Clases2](https://drive.google.com/file/d/1sPNdq3vhxkXUSs-tjRPlf0A731BSN7Ro/view?usp=sharing)
-![CombatHistory](https://drive.google.com/file/d/10D0sI4TdeMOWYK1bjIPNC47gjiHnz4Gn/view?usp=sharing)
-![CombatA](https://drive.google.com/file/d/1_QdJ_RhgNxO9M9txNVm5r-o95Fenayws/view?usp=sharing)
-![CombatAP1](https://drive.google.com/file/d/1jMj1Vu39KBqnmF7KBh24f6-96pQG8xHF/view?usp=sharing)
-![CombatAP2](https://drive.google.com/file/d/1bLDJSWbvVtJ7mBUGsFeDU_F1d0FwR_kq/view?usp=sharing)
-![CombatAP3](https://drive.google.com/file/d/1RnsV4iztiRCBBkXFS3dCrySqjL2M91dz/view?usp=sharing)
-![CombatAP4](https://drive.google.com/file/d/1FCUXLvzNhhvPwL3BAALGvH2h3T1T3FKj/view?usp=sharing)
-![CombatAP5](https://drive.google.com/file/d/1k_laJ6xoXSRqKjySy9CFItphAx4ZNKqz/view?usp=sharing)
-![CombatB](https://drive.google.com/file/d/1PDGMNKovBS22UlPAi3t2y38wCMSCqE6n/view?usp=sharing)
-![CombatBP1](https://drive.google.com/file/d/1VI4EDIhy_dwN0UV6iC8qbAUu3XKH8LHD/view?usp=sharing)
-![CombatBP2](https://drive.google.com/file/d/1a_jSEgeKn5gH9vCDMDnFtb-pi5g2Ag6C/view?usp=sharing)
-![CombatBP3](https://drive.google.com/file/d/1dUixDqB3yEgRmQqu0tmBE5Jze7MLzQdq/view?usp=sharing)
-![CombatBP4](https://drive.google.com/file/d/1Zm1GCAp-kDAAI4PALll4tiJV_oC7DTO4/view?usp=sharing)
-![CombatBP5](https://drive.google.com/file/d/1NKkTajainYGpYKbWVaDigcdX2_y7k9zr/view?usp=sharing)
+[Certificat]
+[![Image from Gyazo](https://i.gyazo.com/7d7dac5c8ca72f2b24ecb74a24978475.png)](https://gyazo.com/7d7dac5c8ca72f2b24ecb74a24978475)
+[Perfil]
+[Clases1]
+[Clases2]
+[CombatHistory]
+[CombatA]
+[CombatAP1]
+[CombatAP2]
+[CombatAP3]
+[CombatAP4]
+[CombatAP5]
+[CombatB]
+[CombatBP1]
+[CombatBP2]
+[CombatBP3]
+[CombatBP4]
+[CombatBP5]
 
